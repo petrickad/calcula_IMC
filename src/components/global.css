@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+.container{
+    padding: 40px;
+    border-radius: 50px;
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: var(--primary-color);
+}
+
+:root{
+    --primary-color: #823c3c;
+    --btn-primary-color: #d65c56;
+    --btn-secundary-color: #ebb667;
+}
